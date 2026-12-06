@@ -9,7 +9,7 @@ Hush is a native iOS focus sounds app built with SwiftUI and AVFoundation. It mi
 ## Build & Test
 
 - Open `hush.xcodeproj` in Xcode 16+ and build for **iOS 18+**.
-- Tests run in CI via GitHub Actions on `macos-26` with the `hush` scheme targeting iOS Simulator.
+- Tests run in CI via GitHub Actions on `xcode-27` with the `hush` scheme targeting iOS Simulator.
 
 ## Architecture
 
